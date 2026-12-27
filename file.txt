@@ -1,2 +1,2 @@
 Project notes
-Status: not started
+Status: design finished by User 1
