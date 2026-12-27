@@ -1,2 +1,2 @@
 Project notes
-Status: design finished by User 1
+Status: design finished by User 1, testing started by User 2
